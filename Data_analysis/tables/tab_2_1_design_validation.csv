@@ -1,0 +1,3 @@
+Outcome,Weighted %,Design SE,Kish SE,SRS SE,Design 95% CI,N,Design effect
+FMD,13.64,0.23,0.21,0.12,13.19 - 14.11,85087,3.946
+FPD,21.0,0.26,0.25,0.14,20.48 - 21.52,86870,3.666
